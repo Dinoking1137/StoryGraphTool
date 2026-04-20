@@ -1,58 +1,255 @@
 {
-    "Title": "Campus Life on the West Side",
-    "Credits": "Created by Adam Smith (amsmith@ucsc.edu).",
-    "InitialLocation": "Kresge",
+    "Title": "Disregarded",
+    "Credits": "Created by Aaron Kosoff (adkosoff@ucsc.edu).",
+    "InitialLocation": "Campfire",
+    "InitialBackground": "CampfireBackground.png",
     "Locations": {
-        "Kresge": {
-            "Body": "This is Kresge College, lots of nice trees.",
+        "Campfire": {
+            "Body": "You find yourself sitting beside the campfire. Where do you go?",
+            "Background": "CampfireBackground.png",
             "Choices": [
                 {
-                    "Text": "South",
-                    "Target": "Porter"
-                }
-            ]
-        },
-        "Porter": {
-            "Body": "This is Porter College, the trees are nice here too.",
-            "Choices": [
-                {
-                    "Text": "North",
-                    "Target": "Kresge"
+                    "Text": "Look Around",
+                    "Target": "CFExplore"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Rachel Carson"
-                }
-            ]
-        },
-        "Rachel Carson": {
-            "Body": "Rachel Carson College, more sun and fewer trees.",
-            "Choices": [
-                {
-                    "Text": "North",
-                    "Target": "Porter"
+                    "Text": "Cabin",
+                    "Target": "CabinEntrance"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Oakes"
-                }
-            ]
-        },
-        "Oakes": {
-            "Body": "Oakes College, even the buildings have tree bark on them.",
-            "Choices": [
-                {
-                    "Text": "North",
-                    "Target": "Rachel Carson"
+                    "Text": "Outside Cabin",
+                    "Target": "CabinOutside"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Beyond"
+                    "Text": "Forest",
+                    "Target": "Forest"
                 }
             ]
         },
-        "Beyond": {
-            "Body": "Grass, don't forget to check for ticks!"
+        "CabinEntrance": {
+            "Body": "You wait at the cabin entrance. Where do you explore",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Look Around",
+                    "Target": "CEExplore"
+                },
+                {
+                    "Text": "Campfire",
+                    "Target": "Campfire"
+                },
+                {
+                    "Text": "Kitchen",
+                    "Target": "CabinKitchen"
+                },
+                {
+                    "Text": "Living Room",
+                    "Target": "CabinLivingRoom"
+                }
+            ]
+        },
+        "CabinKitchen": {
+            "Body": "Having entered the cabin, your first instinct was to check the kitchen for clues. What do you do?",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Look Around",
+                    "Target": "CKExplore"
+                },
+                {
+                    "Text": "Entrance", 
+                    "Target": "CabinEntrance"
+                }
+            ]
+        },
+        "CabinLivingRoom": {
+            "Body": "You've entered the cabin living room. What do you do?",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Look Around",
+                    "Target": "CLRExplore"
+                },
+                {
+                    "Text": "Entrance",
+                    "Target": "CabinEntrance"
+                }
+            ]
+        },
+        "CabinBasement": {
+            "Body": "You enter the secret room hidden under the couch. In the basement, two graves lie in darkness. It is almost pitch black.",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Look Around",
+                    "Target": "CBExplore"
+                },
+                {
+                    "Text": "Living Room",
+                    "Target": "CabinLivingRoom"
+                }
+            ]
+        },
+        "CabinOutside": {
+            "Body": "You decide to inspect the cabin from the outside. What do you do?",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Look Around",
+                    "Target": "COSExplore"
+                },
+                {
+                    "Text": "Campfire",
+                    "Target": "Campfire"
+                },
+                {
+                    "Text": "Behind",
+                    "Target": "CabinBackside"
+                }
+            ]
+        },
+        "CabinBackside": {
+            "Body": "You've made it all the way to the backside of the cabin. There's nothing to do but return...",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Look Around",
+                    "Target": "CBSExplore"
+                },
+                {
+                    "Text": "Outside",
+                    "Target": "CabinOutside"
+                }
+            ]
+        },
+        "Forest": {
+            "Body": "You've descended into the forgotten forest. What do you do?",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Look Around",
+                    "Target": "FExplore"
+                },
+                {
+                    "Text": "Campfire",
+                    "Target": "Campfire"
+                },
+                {
+                    "Text": "Gate",
+                    "Target": "Exit"
+                }
+            ]
+        },
+        "Exit": {
+            "Body": "You've made it to the walls of the cabin. Return?",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Look Around",
+                    "Target": "EExplore"
+                },
+                {
+                    "Text": "Forest",
+                    "Target": "Forest"
+                }
+            ]
+        },
+        "CFExplore": {
+            "Body": "Looking around the campfire, you cant help but feel isolated in this unending forest. The winds continue to whistle this hollow tone. You cant help but go mad.",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "Campfire"
+                }
+            ]
+        },
+        "CEExplore": {
+            "Body": "An odor permeates throughout the cabin. The cabin itself is rustic and decaying with dust and spiderwebs at every glance. This place feels as though its been abandoned for quite some time.",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "CabinEntrance"
+                }
+            ]
+        },
+        "CKExplore": {
+            "Body": "Interestingly, there is a bunch of candles illuminating the space. Without questioning why, you decide to obtain one of these candles.",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "CabinKitchen"
+                }
+            ]
+        },
+        "CLRExplore": {
+            "Body": "In skulking around the living room, you recognize a suspicious opening under the couch.",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "CabinLivingRoom"
+                }
+            ]
+        },
+        "CBExplore": {
+            "Body": "You attempt to explore the basement.",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "CabinBasement"
+                }
+            ]
+        },
+        "COSExplore": {
+            "Body": "Peering by the side of the cabin, you notice an opening to a basement poking beside the house. Despite shaking the door open, its locked...",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "CabinOutside"
+                }
+            ]
+        },
+        "CBSExplore": {
+            "Body": "Looking behind the cabin, theres a lot of tools thrown haphazardly against its walls. Peering closer, youre able to find a key.",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "CabinBackside"
+                }
+            ]
+        },
+        "FExplore": {
+            "Body": "You look around the forest to see if theres means to escape. At every turn, theres a tall chain fence that blocks your path. Nothing...",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "Forest"
+                }
+            ]
+        },
+        "EExplore": {
+            "Body": "The gate is locked by heavy chains. Doesn't seem theres gonna be an easy way to escape.",
+            "Background": "",
+            "Choices": [
+                {
+                    "Text": "Return",
+                    "Target": "Exit"
+                }
+            ]
+        },
+        "Escape":{
+            "Body": "eRROR_404",
+            "Background": "foxyJumpscare.gif",
+            "Choices": [
+            ]
         }
+        
     }
 }
