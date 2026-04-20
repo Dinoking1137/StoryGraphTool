@@ -9,9 +9,20 @@ class Engine {
         this.firstSceneClass = firstSceneClass;
         this.storyDataUrl = storyDataUrl;
 
-        this.header = document.body.appendChild(document.createElement("h1"));
-        this.output = document.body.appendChild(document.createElement("div"));
-        this.actionsContainer = document.body.appendChild(document.createElement("div"));
+        this.container = document.body.appendChild(document.createElement("div"));
+        this.container.id = "container";
+
+        this.header = this.container.appendChild(document.createElement("h1"));
+        this.output = this.container.appendChild(document.createElement("div"));
+        this.actionsContainer = this.container.appendChild(document.createElement("div"));
+
+        //Player state manipulation
+        this.playerState = {
+            hasKey: false,
+            trapDoor: false,
+            hasCandle: false,
+            hasSaw: false
+        };
 
         fetch(storyDataUrl).then(
             (response) => response.json()
@@ -24,6 +35,14 @@ class Engine {
     }
 
     gotoScene(sceneClass, data) {
+        //while (this.output.firstChild){
+        //    this.output.removeChild(this.output.firstChild);
+        //}
+
+        //while (this.actionsContainer.firstChild){
+        //    this.actionsContainer.removeChild(this.actionsContainer.firstChild);
+        //}
+
         this.scene = new sceneClass(this);
         this.scene.create(data);
     }
