@@ -1,58 +1,113 @@
 {
-    "Title": "Campus Life on the West Side",
-    "Credits": "Created by Adam Smith (amsmith@ucsc.edu).",
-    "InitialLocation": "Kresge",
+    "Title": "Disregarded",
+    "Credits": "Created by Aaron Kosoff (adkosoff@ucsc.edu).",
+    "InitialLocation": "Campfire",
     "Locations": {
-        "Kresge": {
-            "Body": "This is Kresge College, lots of nice trees.",
+        "Campfire": {
+            "Body": "You find yourself sitting beside the campfire. Where do you go?",
             "Choices": [
                 {
-                    "Text": "South",
-                    "Target": "Porter"
-                }
-            ]
-        },
-        "Porter": {
-            "Body": "This is Porter College, the trees are nice here too.",
-            "Choices": [
-                {
-                    "Text": "North",
-                    "Target": "Kresge"
+                    "Text": "Cabin",
+                    "Target": "CabinEntrance"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Rachel Carson"
-                }
-            ]
-        },
-        "Rachel Carson": {
-            "Body": "Rachel Carson College, more sun and fewer trees.",
-            "Choices": [
-                {
-                    "Text": "North",
-                    "Target": "Porter"
+                    "Text": "Outside Cabin",
+                    "Target": "CabinOutside"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Oakes"
+                    "Text": "Forest",
+                    "Target": "Forest"
                 }
             ]
         },
-        "Oakes": {
-            "Body": "Oakes College, even the buildings have tree bark on them.",
+        "CabinEntrance": {
+            "Body": "You wait at the cabin entrance. Where do you explore",
             "Choices": [
                 {
-                    "Text": "North",
-                    "Target": "Rachel Carson"
+                    "Text": "Campfire",
+                    "Target": "Campfire"
                 },
                 {
-                    "Text": "South",
-                    "Target": "Beyond"
+                    "Text": "Kitchen",
+                    "Target": "CabinKitchen"
+                },
+                {
+                    "Text": "Living Room",
+                    "Target": "CabinLivingRoom"
                 }
             ]
         },
-        "Beyond": {
-            "Body": "Grass, don't forget to check for ticks!"
+        "CabinKitchen": {
+            "Body": "Having entered the cabin, your first instinct was to check the kitchen for clues. What do you do?",
+            "Choices": [
+                {
+                    "Text": "Entrance",
+                    "Target": "CabinEntrance"
+                }
+            ]
+        },
+        "CabinLivingRoom": {
+            "Body": "You've entered the cabin living room. What do you do?",
+            "Choices": [
+                {
+                    "Text": "Entrance",
+                    "Target": "CabinEntrance"
+                }
+            ]
+        },
+        "CabinBasement": {
+            "Body": "ERROR404",
+            "Choices": [
+                {
+                    "Text": "Living Room",
+                    "Target": "CabinLivingRoom"
+                }
+            ]
+        },
+        "CabinOutside": {
+            "Body": "You decide to inspect the cabin from the outside. What do you do?",
+            "Choices": [
+                {
+                    "Text": "Campfire",
+                    "Target": "Campfire"
+                },
+                {
+                    "Text": "Behind",
+                    "Target": "CabinBackside"
+                }
+            ]
+        },
+        "CabinBackside": {
+            "Body": "You've made it all the way to the backside of the cabin. There's nothing to do but return...",
+            "Choices": [
+                {
+                    "Text": "Outside",
+                    "Target": "CabinOutside"
+                }
+            ]
+        },
+        "Forest": {
+            "Body": "You've descended into the forgotten forest. What do you do?",
+            "Choices": [
+                {
+                    "Text": "Campfire",
+                    "Target": "Campfire"
+                },
+                {
+                    "Text": "Gate",
+                    "Target": "Exit"
+                }
+            ]
+        },
+        "Exit": {
+            "Body": "You've made it to the walls of the cabin. Return?",
+            "Choices": [
+                {
+                    "Text": "Forest",
+                    "Target": "Forest"
+                }
+            ]
         }
+        
     }
 }
